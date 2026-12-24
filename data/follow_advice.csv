@@ -1,0 +1,4 @@
+KL,pipes_open,km_open,moving_m3,rule_h,epanet_h,one_block_in_ten_waits_longer_than_h,slowest_block_h,lowest_pressure_psi,with_a_quarter_more_use_psi
+"today, full town",1274,252.49777,7919.89711,6.53491,6.51982,16.43013,42.37293,40.30824,26.85636
+"half empty, nothing done",1274,252.49777,7870.326,12.42185,12.41844,28.31574,91.30718,61.66749,57.70536
+"half empty, advice followed",1053,173.07498,4126.58271,6.51305,6.51262,15.02487,57.81184,40.30645,21.40605

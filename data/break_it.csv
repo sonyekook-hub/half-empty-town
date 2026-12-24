@@ -1,0 +1,8 @@
+what I changed,"balance, h","EPANET, h"
+nothing,12.225685912030611,12.208897590637207
+use is the same at every hour,12.242992219752248,12.178306579589844
+"tank: first in, first out",12.225685912030611,12.230817794799805
+"tank: last in, first out (483 m3 below its lowest level stand still)",6.906129256986428,6.910823345184326
+water arrives 10 hours old,22.225685912030613,22.205398559570312
+"40% leaks beside the two plants, age at the taps",12.225684384097379,12.199659784841685
+"40% leaks spread like use, age at the taps",7.302053420941364,7.338232884497665

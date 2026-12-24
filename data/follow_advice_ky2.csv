@@ -1,0 +1,4 @@
+network,state,tanks_in_use,pipes_open,km_open,moving_m3,rule_h,epanet_h,one_block_in_ten_waits_longer_than_h,slowest_block_h,lowest_pressure_psi,hours_in_tanks
+Kentucky 2,"today, full town",3,1124,152.2485,9443.3,28.6662,28.6105,75.3339,242.5442,40.2315,19.7142
+Kentucky 2,"half empty, nothing done",3,1124,152.2485,8934.4,53.8655,52.9037,135.4558,325.0088,40.5985,37.2813
+Kentucky 2,"half empty, advice followed",2,998,112.3935,4792.4963,28.8938,28.5699,82.2311,291.8428,40.2036,18.056
